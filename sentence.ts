@@ -1,0 +1,1 @@
+export const SENTENCE = "You wrote 'monthly'; I read 'momently', panicked, and ran it 44,640 times. In my defense, every single one was on time.";
